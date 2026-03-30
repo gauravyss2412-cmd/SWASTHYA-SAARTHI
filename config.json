@@ -1,0 +1,13 @@
+{
+  "app_name": "Swasthya Saathi",
+  "app_name_hindi": "स्वास्थ्य सारथी",
+  "version": "1.0.0",
+  "port": 5000,
+  "debug": false,
+  "secret_key": "swasthya-saathi-secret-change-in-production",
+  "disclaimer": "⚠ IMPORTANT DISCLAIMER: Swasthya Saathi is an AI-assisted educational tool and is NOT a substitute for professional medical diagnosis, advice, or treatment. Always seek the advice of a qualified healthcare provider for any medical condition. In case of emergency, call 112 immediately.",
+  "supported_languages": ["en", "hi"],
+  "max_symptoms_input_length": 1000,
+  "result_conditions_count": 6,
+  "cors_origins": ["http://localhost:5000", "http://127.0.0.1:5000"]
+}
